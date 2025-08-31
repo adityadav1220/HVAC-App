@@ -1,0 +1,4 @@
+"Category (e.g., Drainage)",Original Step Text (from your XLS),Plain-English Step Title (short),Plain-English Step Description (1 sentence),Requires Photo? (Yes/No),Requires Comment? (Yes/No)
+Drainage,Verify condensate drain slope and trap present,Check drain slope and trap,Make sure the drain line slopes down and the trap is installed.,Yes,Yes
+Electrical,Inspect terminal wiring for tightness,Check wiring tightness,Look for loose wires at terminals and tighten if needed.,Yes,Yes
+Mechanical,Check filter condition and fitment,Check filters,Filters are clean and fit properly in place.,Yes,No

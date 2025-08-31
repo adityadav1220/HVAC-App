@@ -1,0 +1,27 @@
+
+# macOS
+.DS_Store
+
+# JetBrains
+.idea/
+*.iml
+
+# Android/Gradle
+.gradle/
+build/
+app/build/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+# Keystores
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# Node (if used later for tooling)
+node_modules/
+dist/
